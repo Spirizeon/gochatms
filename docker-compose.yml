@@ -1,0 +1,11 @@
+services:
+  sender:
+    build: sender
+  rabbitmq:
+    image: rabbitmq:management-alpine
+  receiver:
+    build: receiver
+
+networks:
+  gochat:
+    driver: bridge
